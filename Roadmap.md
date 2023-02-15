@@ -15,3 +15,4 @@
 * add loading state
 * proxy server for clean player
 * build perfect player
+* link share with timestamp
