@@ -16,6 +16,6 @@
 * proxy server for clean player
 * build perfect player
 * link share with timestamp
-* track hours (per artist)
+* track hours (per artist) -> ranks (also on discord)
 * fancy track link share (https://remember.fm/set/lost-frequencies/forest-national-brussels/are-you-with-me)
 * themes
