@@ -8,4 +8,4 @@
 * arrangable media library
 * submitting tracklists feature
 * public tracklists and events api
-
+* add wavebar to the sets
