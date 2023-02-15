@@ -23,3 +23,4 @@
 * OAuth2
 * Resume playback for user
 * audio visualizer for shows https://www.youtube.com/watch?v=wKnjP6F6Bnc
+https://www.framer.com/motion/
