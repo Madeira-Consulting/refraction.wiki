@@ -9,3 +9,4 @@
 * submitting tracklists feature
 * public tracklists and events api
 * add wavebar to the sets
+* toggle between set and individual track progressbar
