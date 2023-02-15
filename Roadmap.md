@@ -20,3 +20,5 @@
 * fancy track link share (https://remember.fm/set/lost-frequencies/forest-national-brussels/are-you-with-me)
 * themes
 * PWA
+* OAuth2
+* Resume playback for user
