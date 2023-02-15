@@ -16,3 +16,4 @@
 * proxy server for clean player
 * build perfect player
 * link share with timestamp
+* fancy track link share (https://remember.fm/set/lost-frequencies/forest-national-brussels/are-you-with-me)
