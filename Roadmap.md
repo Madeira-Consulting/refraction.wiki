@@ -12,3 +12,4 @@
 * toggle between set and individual track progressbar
 * fancy urls (e.g remember.fm/set/lost-frequencies/forest-national-brussels)
 * fancy html title (toggle between e.g. "remember.fm | 🔭🌖" and "14:32 | //currentTrack//", etc)
+* add loading state
