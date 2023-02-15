@@ -14,3 +14,4 @@
 * fancy html title (toggle between e.g. "remember.fm | 🔭🌖" and "14:32 | //currentTrack//", etc)
 * add loading state
 * proxy server for clean player
+* build perfect player
