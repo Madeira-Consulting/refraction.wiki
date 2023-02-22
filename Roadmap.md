@@ -25,3 +25,4 @@
 * audio visualizer for shows https://www.youtube.com/watch?v=wKnjP6F6Bnc
 * https://www.framer.com/motion/
 * landing page https://www.youtube.com/watch?v=EJxeMbDTkVI
+* artist concert tracker https://acousti.co/songkick
